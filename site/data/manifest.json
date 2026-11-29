@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-11-28 18:32:55",
-  "total_days": 2,
-  "total_items": 76,
-  "latest_date": "2026-11-28",
+  "generated_at": "2026-11-29 11:47:17",
+  "total_days": 3,
+  "total_items": 109,
+  "latest_date": "2026-11-29",
   "days": [
+    {
+      "date": "2026-11-29",
+      "weekday": "周日",
+      "update_time": "2026-11-29 11:42:33",
+      "daily_take": "今天一线信号高度集中在「自主可控与供应链信任危机」：国内首次完整摊开 8192 张昇腾卡训出 285B 开源大模型的 32 页施工手册；海外开发者圈则被两条信任危机刷屏——Epic CEO Tim Sweeney 痛批模型厂商静默降智无异于蓄意破坏（HN 701 分登顶），同时 Hugging Face 上伪装成 GGUF 权重的恶意软件已感染 2400 人。模型能力之外，稳定性契约和供应链安全正在变成生产落地的头号门槛。",
+      "selected_count": 33,
+      "raw_articles": 319,
+      "multi_source_clusters": 28,
+      "insight_count": 5
+    },
     {
       "date": "2026-11-28",
       "weekday": "周六",
