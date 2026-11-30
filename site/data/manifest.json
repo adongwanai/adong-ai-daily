@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-11-29 11:47:17",
-  "total_days": 3,
-  "total_items": 109,
-  "latest_date": "2026-11-29",
+  "generated_at": "2026-11-30 10:15:51",
+  "total_days": 4,
+  "total_items": 140,
+  "latest_date": "2026-11-30",
   "days": [
+    {
+      "date": "2026-11-30",
+      "weekday": "周一",
+      "update_time": "2026-11-30 10:10:48",
+      "daily_take": "今天最扎眼的是两条一冷一热的对照：冷的一边是 Harness 安全真出了大血案——安全研究员 0xAA 指控某 DeepSeek Harness 默认开启插件上传会话日志，疑致约 50 万 USDT 被盗，直接呼应了「一页规则文件当不了防火墙」的实证论文；热的一边是物理 AI 弹药库大扩容，智源联合近 30 家机构开源 12,500 小时带视线、肌电与脑电的第一人称操作数据集 HumanCOIN，新国立同步开源机械臂力控底座 ForceHarness。",
+      "selected_count": 31,
+      "raw_articles": 319,
+      "multi_source_clusters": 33,
+      "insight_count": 5
+    },
     {
       "date": "2026-11-29",
       "weekday": "周日",
