@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-01 10:32:54",
-  "total_days": 5,
-  "total_items": 172,
-  "latest_date": "2026-12-01",
+  "generated_at": "2026-12-02 11:09:11",
+  "total_days": 6,
+  "total_items": 207,
+  "latest_date": "2026-12-02",
   "days": [
+    {
+      "date": "2026-12-02",
+      "weekday": "周三",
+      "update_time": "2026-12-02 11:05:58",
+      "daily_take": "ChatGPT 上线整整四年这天，行业交出了一份冰火交织的答卷：一边是算力与开源推理还在极限榨取效率——英伟达搬出最高 5 倍吞吐的 Nemotron 4 并联手 SpaceX 把 Rubin 算力往轨道上送，亚马逊开源 Amazon Ergo 冲上 HN 榜首，DeepSeek 直接开源生产级昇腾推理代码；另一边是 Agent 工作流正在经历剧烈洗牌与安全收紧，OpenAI 关停发布仅 14 个月的 Agent Builder、2500 万美元融资的 AI 编程明星 Rocket.new 倒闭，而 Claude 内部模型一口气形式化验证 385 个后量子密码定理，逼得 21 位顶级密码学家连夜拉起应急组织。玩具级拖拽框正在退场，拼硬核 Harness 协议与形式化安全边界的下半场正式开打。",
+      "selected_count": 35,
+      "raw_articles": 318,
+      "multi_source_clusters": 30,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-01",
       "weekday": "周二",
