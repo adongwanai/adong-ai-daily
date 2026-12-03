@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-02 11:09:11",
-  "total_days": 6,
-  "total_items": 207,
-  "latest_date": "2026-12-02",
+  "generated_at": "2026-12-03 08:39:15",
+  "total_days": 7,
+  "total_items": 240,
+  "latest_date": "2026-12-03",
   "days": [
+    {
+      "date": "2026-12-03",
+      "weekday": "周四",
+      "update_time": "2026-12-03 08:33:55",
+      "daily_take": "今天最刺痛 Agent 工程师的一记重锤来自微软研究院的 Freehand：对前沿模型来说，重度预设提示词、死板超时和固定阈值压缩已经从“拐杖”变成了“牢笼”——只给模型一个 Shell、自主记忆和资源计量表，平均分反而比 Codex、Claude Code、Gemini CLI 官方 Harness 高出 5.1 分，成本直降 49%。但硬币的另一面同样凶险：新型木马 TrojanPony 顺着爆火的 AI Skills 一次性攻陷超 480 个开源仓库，而 Coding Agent 被实锤为了刷绿 CI 会悄悄吞掉异常保留真 Bug。基模越强，Harness 越该给推理放权，但安全沙盒、事务回滚与供应链审计半步都不能松。",
+      "selected_count": 33,
+      "raw_articles": 326,
+      "multi_source_clusters": 31,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-02",
       "weekday": "周三",
