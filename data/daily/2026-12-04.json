@@ -1,0 +1,1367 @@
+{
+  "schema_version": "2.0",
+  "date": "2026-12-04",
+  "weekday": "周五",
+  "update_time": "2026-12-04 14:47:36",
+  "daily_take": "今天国产开源基座把“超大总量”和“极致稀疏单卡部署”两头都捅破了：MiniMax 甩出 2.74 万亿参数原生多模态 MoE 大模型 M4（百万上下文且已在昇腾跑通），阿里紧跟着开源每次仅激活 3B 参数的 Qwen4-35B-A3B，量化后消费级单卡就能跑出逼近千亿模型的效果；与此同时，一贯激进开源的 DeepSeek 首次发文件划出三道安全防线，明确对前沿高风险模型保留限制开源的刹车片，字节 Seed 也首次公开表态“绝不蒸馏、死磕原生 Scaling”。开源拼完性价比之后，真正的较量已经进到原创预训练底牌与形式化安全护栏。",
+  "stats": {
+    "raw_articles": 325,
+    "blocked_filtered": 0,
+    "unique_clusters": 285,
+    "candidate_count": 100,
+    "multi_source_clusters": 39,
+    "ok_sources": 19,
+    "total_sources": 19,
+    "selected_count": 35
+  },
+  "top_picks": [
+    {
+      "id": "N083",
+      "category": "开源工具",
+      "headline": "MiniMax 开源 2.74 万亿参数原生多模态 MoE 模型 MiniMax-M4，支持百万上下文",
+      "one_liner": "MiniMax 正式发布并开源原生多模态混合专家旗舰模型 MiniMax-M4，总参数规模达 2.74 万亿、支持 100 万 Token 上下文窗口并已完成国产昇腾算力适配，在 Hacker News 获 468 赞。",
+      "adong_note": "原生多模态 + 超长百万窗口 + 昇腾首日跑通，精准卡位长视频理解与跨仓库大型代码库 Agent 场景，国内超大 MoE 开源牌桌又多一员猛将。",
+      "primary_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "primary_source": "Hacker News",
+      "tier": "opensource",
+      "author": "cmrdporcupine",
+      "resonance_count": 1,
+      "heat_badge": "468 pts",
+      "focus_hits": [
+        "World Model"
+      ],
+      "sources": [
+        {
+          "source_id": "hot-hn",
+          "name": "Hacker News",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "heat": 468,
+          "heat_unit": "pts",
+          "tier": "opensource"
+        }
+      ]
+    },
+    {
+      "id": "N032",
+      "category": "开源工具",
+      "headline": "阿里开源高稀疏模型 Qwen4-35B-A3B：每次推理仅激活 3B，部分能力媲美千亿级模型",
+      "one_liner": "阿里通义千问团队开源 Qwen4-35B-A3B 混合专家模型，总参数 35B 但单 Token 推理仅激活 3B 参数，量化后单张消费级显卡即可流畅运行，多项基准追平千亿级 Qwen3.8-Flash。",
+      "adong_note": "做本地 CLI Agent 或高频子任务路由最舒服的甜点规格：3B 激活意味着笔记本和单张 4090 都能飙出极高解码吞吐，而 35B 总知识容量又兜住了工具调用智商。",
+      "primary_url": "https://www.ithome.com/1/036/777.htm",
+      "primary_source": "IT之家",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "开源",
+        "大模型"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/777.htm",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N007",
+      "category": "政策监管",
+      "headline": "DeepSeek 首次发布开源 AI 风险管控框架文件：设立三道“防线”，高危前沿能力或限制开源",
+      "one_liner": "DeepSeek 正式公布开源模型安全与风险分级管控文件，围绕研发评估、部署缓冲与外部滥用阻断设立三道防线，明确当未来模型在网安、生化等维度跨过特定风险阈值时将采取限制开源措施。",
+      "adong_note": "非常关键的风向标：连开源最彻底的 DeepSeek 都提前把“限制开源触发条件”写成白纸黑字的制度了——一方面是对冲海外监管口实，另一方面也说明下一代内部模型的攻防能力确实到了需要设保险丝的级别。",
+      "primary_url": "https://www.aibase.com/zh/news/32701",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "",
+      "focus_hits": [
+        "开源",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32701",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        },
+        {
+          "source_id": "ainav-ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/622.htm",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N074",
+      "category": "科研进展",
+      "headline": "Claude 再破算子理论世纪数学难题，形式化证伪“不变子空间问题”相关猜想",
+      "one_liner": "继连续产出后量子密码学验证定理后，Claude 在泛函分析与算子理论领域再度取得实质进展，围绕困扰数学界近百年的不变子空间问题（Invariant Subspace Problem）构造反例并完成严格验证。",
+      "adong_note": "注意这类突破的共性范式：不再让模型凭语感瞎猜证明步骤，而是把反例搜索与形式化编译器闭环焊死，算力开始直接转化为数学反例搜索覆盖率。",
+      "primary_url": "https://hub.baai.ac.cn/view/60328",
+      "primary_source": "智源社区",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "",
+      "focus_hits": [
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-baai",
+          "name": "智源社区",
+          "url": "https://hub.baai.ac.cn/view/60328",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "papers"
+        },
+        {
+          "source_id": "ainav-xinzhiyuan",
+          "name": "新智元",
+          "url": "https://www.163.com/dy/article/LD73RN270511ABV6.html?spss=dy_author",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    }
+  ],
+  "insights": [
+    {
+      "title": "MoE 稀疏比进入“10:1 甚至更高”时代：云端冲 3T 旗舰，端侧守 3B 激活红线",
+      "body": "今天两款重磅国产开源模型把混合专家（MoE）的尺码分层演得淋漓尽致：MiniMax-M4 拉到 2.74 万亿总参数配百万上下文正面硬刚全球闭源旗舰，并同步在昇腾集群跑通；阿里千问的 Qwen4-35B-A3B 则把激活比压到极致——总参 35B、每次前向仅激活 3B，让单张消费级显卡就能本地跑出接近千亿级 Qwen3.8-Flash 的推理水准；欧洲新秀 Prelude 9B 也在 HN 狂揽 850 多赞。对应用团队来说，重规划交给 2T+ 云端稀疏巨兽、高频子任务下放给单卡 3B 激活小钢炮，已是今年最划算的混合路由配方。",
+      "evidence_ids": [
+        "N083",
+        "N032",
+        "N073"
+      ]
+    },
+    {
+      "title": "DeepSeek 首次给开源装“安全闸门”，字节亮牌不蒸馏，头部玩家集体告别草莽期",
+      "body": "过去一年以全量开源横扫全球榜单的 DeepSeek 今天首次发布正式风险管控文件，设立三道防线对前沿能力分级评估，明确当模型触及特定高危能力红线时可能限制开源；同日字节 Seed 团队首次对外交底技术路线，公开承诺不靠蒸馏外部大模型刷分，全面押注原生 Scaling、物理世界与 AI 制药；而 AWS 则把 Anthropic 与 OpenAI 的闭源前沿模型直接搬进了大客户自有数据中心。无论开源还是闭源，顶级实验室都在同步补齐合规交付与原创底座两张门票。",
+      "evidence_ids": [
+        "N007",
+        "N034",
+        "N046"
+      ]
+    },
+    {
+      "title": "形式化验证从纯数学定理杀进生产级 GPU 算子，AI 正在自己修补算力地基",
+      "body": "继前两天 385 个后量子密码定理通过验证后，Claude 今天再下一城，形式化证伪算子理论中的“不变子空间问题”相关世纪猜想；更贴近一线工程的是新工作 TensorLean——直接把 Lean 形式化证明搬进生产级 GPU Kernel，从数学上根除一个底层算子边界 Bug 静默污染整场万卡预训练的隐患；零隙智能与奇点逃逸则用智能体自动调优推理引擎，把 33B 视频模型压到 3 秒出 5 秒成片。AI 写底层 CUDA/Triton 算子配 Lean 机器证明，正在成为新一代算力基建标配。",
+      "evidence_ids": [
+        "N074",
+        "N095",
+        "N072"
+      ]
+    },
+    {
+      "title": "Agent 优化主线继续做减法：用 RSI 裁剪执行图、直接预测最终代码产物",
+      "body": "继昨天微软 Freehand 证明重预设 Harness 束缚强模型后，今天学界进一步拿冗余工作流开刀：HarnessMinusMinus 用递归自我改进（RSI）自动修剪智能体执行图，砍掉大量无效中间轮次以节省 Token；《Predict the Product, Not the Observation》则指出 Coding Agent 的世界模型不该去一步步猜终端打印什么日志，而应直接预测整套代码改完后的产物状态；港大罗平团队更是让具身机器人自己改写控制代码，成功率暴涨近 40% 反超 GPT-6 Astra。少走废话中间步、让智能体直接优化可执行图与代码本身，效率收益立竿见影。",
+      "evidence_ids": [
+        "N050",
+        "N052",
+        "N031",
+        "N069"
+      ]
+    },
+    {
+      "title": "周活 12 亿与一周级工程委派背后，高阶专家环境数据成了最赚钱的“卖铲人”",
+      "body": "ChatGPT 周活正式突破 12 亿，Replit CEO 也透露用户已开始把长达整整一周的完整软件工程放心交给 Agent 推进，Momentic 则用 GPT-6.2 自动维护端到端测试。应用端任务跨度越长，对高质量可验证训练轨迹的饥渴就越极端——国内对标 200 亿美元独角兽 Mercor 的高阶数据服务商已跑出 10 倍增长，而训练视频扩散世界模型的门槛更是被新方法打到了 50 GPU 小时以内。廉价众包贴标签早已过时，懂代码、懂科研与物理仿真的专家级环境构造数据正在吃掉最大一块红利。",
+      "evidence_ids": [
+        "N038",
+        "N021",
+        "N081",
+        "N003"
+      ]
+    }
+  ],
+  "categories": [
+    "科研进展",
+    "技术突破",
+    "产品发布",
+    "融资并购",
+    "开源工具",
+    "重磅观点",
+    "行业动态",
+    "政策监管",
+    "产业观察"
+  ],
+  "items": [
+    {
+      "id": "N083",
+      "category": "开源工具",
+      "headline": "MiniMax 开源 2.74 万亿参数原生多模态 MoE 模型 MiniMax-M4，支持百万上下文",
+      "one_liner": "MiniMax 正式发布并开源原生多模态混合专家旗舰模型 MiniMax-M4，总参数规模达 2.74 万亿、支持 100 万 Token 上下文窗口并已完成国产昇腾算力适配，在 Hacker News 获 468 赞。",
+      "adong_note": "原生多模态 + 超长百万窗口 + 昇腾首日跑通，精准卡位长视频理解与跨仓库大型代码库 Agent 场景，国内超大 MoE 开源牌桌又多一员猛将。",
+      "primary_url": "https://github.com/MiniMax-AI/MiniMax-M4",
+      "primary_source": "Hacker News",
+      "tier": "opensource",
+      "author": "cmrdporcupine",
+      "resonance_count": 1,
+      "heat_badge": "468 pts",
+      "focus_hits": [
+        "World Model"
+      ],
+      "sources": [
+        {
+          "source_id": "hot-hn",
+          "name": "Hacker News",
+          "url": "https://github.com/MiniMax-AI/MiniMax-M4",
+          "heat": 468,
+          "heat_unit": "pts",
+          "tier": "opensource"
+        }
+      ]
+    },
+    {
+      "id": "N032",
+      "category": "开源工具",
+      "headline": "阿里开源高稀疏模型 Qwen4-35B-A3B：每次推理仅激活 3B，部分能力媲美千亿级模型",
+      "one_liner": "阿里通义千问团队开源 Qwen4-35B-A3B 混合专家模型，总参数 35B 但单 Token 推理仅激活 3B 参数，量化后单张消费级显卡即可流畅运行，多项基准追平千亿级 Qwen3.8-Flash。",
+      "adong_note": "做本地 CLI Agent 或高频子任务路由最舒服的甜点规格：3B 激活意味着笔记本和单张 4090 都能飙出极高解码吞吐，而 35B 总知识容量又兜住了工具调用智商。",
+      "primary_url": "https://www.ithome.com/1/036/777.htm",
+      "primary_source": "IT之家",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "开源",
+        "大模型"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/777.htm",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N073",
+      "category": "开源工具",
+      "headline": "欧洲开放权重模型 Prelude 9B 发布，冲上 Hacker News 热榜获 859 赞",
+      "one_liner": "面向高效端侧与本地私有部署场景的欧洲开源模型 Prelude 9B 正式公开权重与技术细节，凭借扎实的跨语言与代码表现引发全球开发者实测，登上 HN 热榜。",
+      "adong_note": "",
+      "primary_url": "https://openeurollm.eu/blog/prelude-announcement",
+      "primary_source": "Hacker News",
+      "tier": "opensource",
+      "author": "magru",
+      "resonance_count": 1,
+      "heat_badge": "859 pts",
+      "focus_hits": [
+        "World Model"
+      ],
+      "sources": [
+        {
+          "source_id": "hot-hn",
+          "name": "Hacker News",
+          "url": "https://openeurollm.eu/blog/prelude-announcement",
+          "heat": 859,
+          "heat_unit": "pts",
+          "tier": "opensource"
+        }
+      ]
+    },
+    {
+      "id": "N037",
+      "category": "开源工具",
+      "headline": "谷歌发布开源医疗辅助模型 MedGemma 2，聚焦临床诊疗记录核对与查漏补缺",
+      "one_liner": "继前一日开源细胞筛选模型 CellGemma 后，谷歌推出第二代开源医疗模型 MedGemma 2，重点强化临床病历复核、影像报告交叉校验与鉴别诊断提示能力。",
+      "adong_note": "",
+      "primary_url": "https://www.aibase.com/zh/news/32696",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "开源",
+        "大模型"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32696",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N001",
+      "category": "开源工具",
+      "headline": "上海创智学院学生团队从零预训练出千亿级开源基座模型，跻身 300B 量级第一梯队",
+      "one_liner": "上海创智学院一支以青年学生为主力的研发团队公开了从零完成数据清洗、分布式稳定性治理与预训练的千亿参数级开源基座模型，综合评测进入全球 300B 档位第一梯队。",
+      "adong_note": "",
+      "primary_url": "https://hub.baai.ac.cn/view/60307",
+      "primary_source": "智源社区",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 3,
+      "heat_badge": "",
+      "focus_hits": [
+        "开源"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-baai",
+          "name": "智源社区",
+          "url": "https://hub.baai.ac.cn/view/60307",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "papers"
+        },
+        {
+          "source_id": "ainav-liangziwei",
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514531.html",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        },
+        {
+          "source_id": "rss-qbitai",
+          "name": "量子位 RSS",
+          "url": "https://www.qbitai.com/2026/12/514531.html",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N095",
+      "category": "开源工具",
+      "headline": "TensorLean：面向生产级 GPU 算子的 Lean 形式化验证框架，根除静默数值缺陷",
+      "one_liner": "针对单个底层 GPU Kernel 边界错误即可静默污染大模型训练与推理结果的隐患，TensorLean 构建了基于 Lean 定理证明器的生产级算子正确性形式化验证工具链。",
+      "adong_note": "用 AI 自动写 Triton/CUDA 算子加速很快，但谁都不敢拍胸脯保证边界条件没越界——配一套 Lean 形式化验证直接把“敢不敢上线生产”的顾虑打消了。",
+      "primary_url": "https://huggingface.co/papers/2612.05654",
+      "primary_source": "HF Daily Papers",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "8 upvotes",
+      "focus_hits": [
+        "World Model",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "hf-papers",
+          "name": "HF Daily Papers",
+          "url": "https://huggingface.co/papers/2612.05654",
+          "heat": 8,
+          "heat_unit": "upvotes",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N074",
+      "category": "科研进展",
+      "headline": "Claude 再破算子理论世纪数学难题，形式化证伪“不变子空间问题”相关猜想",
+      "one_liner": "继连续产出后量子密码学验证定理后，Claude 在泛函分析与算子理论领域再度取得实质进展，围绕困扰数学界近百年的不变子空间问题（Invariant Subspace Problem）构造反例并完成严格验证。",
+      "adong_note": "注意这类突破的共性范式：不再让模型凭语感瞎猜证明步骤，而是把反例搜索与形式化编译器闭环焊死，算力开始直接转化为数学反例搜索覆盖率。",
+      "primary_url": "https://hub.baai.ac.cn/view/60328",
+      "primary_source": "智源社区",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "",
+      "focus_hits": [
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-baai",
+          "name": "智源社区",
+          "url": "https://hub.baai.ac.cn/view/60328",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "papers"
+        },
+        {
+          "source_id": "ainav-xinzhiyuan",
+          "name": "新智元",
+          "url": "https://www.163.com/dy/article/LD73RN270511ABV6.html?spss=dy_author",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N003",
+      "category": "科研进展",
+      "headline": "不到 50 GPU 小时从零训练高表现力自回归视频扩散世界模型",
+      "one_liner": "针对交互式视频世界模型训练动辄消耗数千卡时的算力门槛，新研究优化了自回归潜扩散训练目标与采样课程，在低于 50 GPU 小时预算内从零训出能模拟复杂动态交互的世界模型。",
+      "adong_note": "",
+      "primary_url": "https://huggingface.co/papers/2612.06312",
+      "primary_source": "HF Daily Papers",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "3 upvotes",
+      "focus_hits": [
+        "World Model"
+      ],
+      "sources": [
+        {
+          "source_id": "hf-papers",
+          "name": "HF Daily Papers",
+          "url": "https://huggingface.co/papers/2612.06312",
+          "heat": 3,
+          "heat_unit": "upvotes",
+          "tier": "papers"
+        },
+        {
+          "source_id": "rss-arxiv-ai",
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06312v1",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N052",
+      "category": "科研进展",
+      "headline": "面向 Coding Agent 的产物级世界模型：直接预测最终代码状态而非逐步终端观测",
+      "one_liner": "突破传统智能体世界模型逐回合预测命令行局部输出的低效范式，提出产物级世界模型（Product-Level World Models），直接推演一系列修改动作后完整软件产物的结构与行为状态。",
+      "adong_note": "",
+      "primary_url": "https://huggingface.co/papers/2612.04946",
+      "primary_source": "HF Daily Papers",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "1 upvotes",
+      "focus_hits": [
+        "Agent",
+        "World Model"
+      ],
+      "sources": [
+        {
+          "source_id": "hf-papers",
+          "name": "HF Daily Papers",
+          "url": "https://huggingface.co/papers/2612.04946",
+          "heat": 1,
+          "heat_unit": "upvotes",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N050",
+      "category": "科研进展",
+      "headline": "HarnessMinusMinus：利用递归自我改进（RSI）裁剪优化执行图，大幅压降 Token 开销",
+      "one_liner": "提出面向智能体运行时的自动瘦身方法 HarnessMinusMinus，通过分析历史执行轨迹中的低效节点与冗余校验回路，闭环演化精简执行图，在不掉点的前提下显著降低单任务 Token 消耗。",
+      "adong_note": "",
+      "primary_url": "https://www.sohu.com/a/1109716121_129720",
+      "primary_source": "机器之心",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "Harness"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-jiqizhixing",
+          "name": "机器之心",
+          "url": "https://www.sohu.com/a/1109716121_129720",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N069",
+      "category": "科研进展",
+      "headline": "面向 Robot-Use 智能体的大规模 Harness 设计研究：系统量化代码策略与工具抽象收益",
+      "one_liner": "围绕视觉-语言大模型通过编写策略代码与调用感知工具控制机器人的范式，开展大规模控制变量实证，明确了坐标封装、错误回传粒度与验证回路对真机成功率的影响权重。",
+      "adong_note": "",
+      "primary_url": "https://huggingface.co/papers/2611.34778",
+      "primary_source": "HF Daily Papers",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "1 upvotes",
+      "focus_hits": [
+        "Agent",
+        "Harness",
+        "World Model"
+      ],
+      "sources": [
+        {
+          "source_id": "hf-papers",
+          "name": "HF Daily Papers",
+          "url": "https://huggingface.co/papers/2611.34778",
+          "heat": 1,
+          "heat_unit": "upvotes",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N057",
+      "category": "科研进展",
+      "headline": "InSync：通过强化学习对齐具身机器人 System 2 高层规划与 System 1 底层策略",
+      "one_liner": "针对快慢双系统机器人中高层 VLM 规划器常误判底层动作策略真实执行边界与结果的问题，InSync 引入跨层级协同强化学习，使高层指令拆解与底层物理能力保持动态同步。",
+      "adong_note": "",
+      "primary_url": "https://huggingface.co/papers/2612.04415",
+      "primary_source": "HF Daily Papers",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "2 upvotes",
+      "focus_hits": [
+        "Agent"
+      ],
+      "sources": [
+        {
+          "source_id": "hf-papers",
+          "name": "HF Daily Papers",
+          "url": "https://huggingface.co/papers/2612.04415",
+          "heat": 2,
+          "heat_unit": "upvotes",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N023",
+      "category": "科研进展",
+      "headline": "面向桌面操作智能体（Computer Use Agents）的视觉锚定策略强化学习",
+      "one_liner": "针对长时序桌面应用操控中界面元素定位偏差与多步误差累积问题，提出将界面视觉坐标锚定信号与长程任务结果联合优化的策略学习框架。",
+      "adong_note": "",
+      "primary_url": "https://huggingface.co/papers/2612.04357",
+      "primary_source": "HF Daily Papers",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "10 upvotes",
+      "focus_hits": [
+        "Agent",
+        "World Model"
+      ],
+      "sources": [
+        {
+          "source_id": "hf-papers",
+          "name": "HF Daily Papers",
+          "url": "https://huggingface.co/papers/2612.04357",
+          "heat": 10,
+          "heat_unit": "upvotes",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N016",
+      "category": "科研进展",
+      "headline": "Dream-Folding-Bench：系统评测通用 Coding Agent 能否独立完成蛋白质结构折叠计算",
+      "one_liner": "针对近期社区关于通用编程智能体能否自主解决结构生物学问题的争论，构建标准评测集 Dream-Folding-Bench，检验 Coding Agent 在无专用模板提示下编写与调优蛋白质折叠算法的能力。",
+      "adong_note": "",
+      "primary_url": "https://huggingface.co/papers/2612.05675",
+      "primary_source": "HF Daily Papers",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "18 upvotes",
+      "focus_hits": [
+        "Agent",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "hf-papers",
+          "name": "HF Daily Papers",
+          "url": "https://huggingface.co/papers/2612.05675",
+          "heat": 18,
+          "heat_unit": "upvotes",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N030",
+      "category": "技术突破",
+      "headline": "阿里向全球开放运筹优化科研大模型“百慕大”，刷新 105 道 MIPLIB 历史求解纪录",
+      "one_liner": "阿里巴巴正式对外开放面向复杂运筹与数学规划的科研大模型“百慕大”，在国际权威混合整数规划测试集 MIPLIB 上一举打破 105 道高难算例的历史最优求解纪录。",
+      "adong_note": "",
+      "primary_url": "https://www.aibase.com/zh/news/32710",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "大模型"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32710",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N072",
+      "category": "技术突破",
+      "headline": "零隙智能联合奇点逃逸用 Agent 自动调优推理引擎：33B 视频模型最快 3 秒出 5 秒成片",
+      "one_liner": "零隙智能与奇点逃逸团队让优化智能体直接参与算子融合、缓存调度与并行通信寻优，将 330 亿参数视频生成大模型的端到端推理耗时压缩至最快每 3 秒生成一条 5 秒高清视频。",
+      "adong_note": "",
+      "primary_url": "https://www.sohu.com/a/1109726195_129720",
+      "primary_source": "机器之心",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "推理优化",
+        "大模型"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-jiqizhixing",
+          "name": "机器之心",
+          "url": "https://www.sohu.com/a/1109726195_129720",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N031",
+      "category": "技术突破",
+      "headline": "港大罗平团队实现机器人自主改写控制代码自进化，任务成功率提升近 40% 超 GPT-6 Astra",
+      "one_liner": "香港大学罗平团队构建了支持机器人在真实交互失败后自主诊断并迭代修改底层控制代码的闭环系统，多轮自演进后综合操作成功率提升近 40%，实测表现超越通用旗舰 GPT-6 Astra。",
+      "adong_note": "",
+      "primary_url": "https://36kr.com/p/4097303274914819",
+      "primary_source": "36氪",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "机器人"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-36kr",
+          "name": "36氪",
+          "url": "https://36kr.com/p/4097303274914819",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N049",
+      "category": "技术突破",
+      "headline": "中国团队 RoboPSer 突破多指灵巧手高动态 Sim2Real 瓶颈，真机转笔成功率达 98%",
+      "one_liner": "针对高速非稳定接触任务在仿真到真机迁移中的摩擦力与延迟失配难题，RoboPSer 团队优化动力学域随机化与高频触觉姿态闭环，在真机多指灵巧手连续转笔上实现 98% 成功率。",
+      "adong_note": "",
+      "primary_url": "https://www.sohu.com/a/1109809323_129720",
+      "primary_source": "机器之心",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "机器人"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-jiqizhixing",
+          "name": "机器之心",
+          "url": "https://www.sohu.com/a/1109809323_129720",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N076",
+      "category": "技术突破",
+      "headline": "“世界快照”视觉基座统一上千种下游视觉任务，新任务适配速度较 LoRA 提升 100 倍",
+      "one_liner": "研究团队提出世界快照（World Snapshot）通用视觉表征与超快适配机制，在单套架构内统一覆盖超千类细粒度视觉感知与生成任务，下游新场景微调收敛速度比标准 LoRA 快两个数量级。",
+      "adong_note": "",
+      "primary_url": "https://hub.baai.ac.cn/view/60324",
+      "primary_source": "智源社区",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "",
+      "focus_hits": [
+        "大模型"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-baai",
+          "name": "智源社区",
+          "url": "https://hub.baai.ac.cn/view/60324",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "papers"
+        },
+        {
+          "source_id": "ainav-xinzhiyuan",
+          "name": "新智元",
+          "url": "https://www.163.com/dy/article/LD7GD3R80511ABV6.html?spss=dy_author",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N041",
+      "category": "技术突破",
+      "headline": "FireAnt：从策略与移动端运行环境双向提速的高效端侧手机操控智能体",
+      "one_liner": "跳出单纯压缩模型参数的常规思路，FireAnt 联合改造手机端动作执行环境接口与紧凑策略模型，大幅砍掉屏幕截屏渲染与 UI 树解析的端到端系统等待延迟。",
+      "adong_note": "",
+      "primary_url": "https://arxiv.org/abs/2612.06285v1",
+      "primary_source": "arXiv cs.AI",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "Agent"
+      ],
+      "sources": [
+        {
+          "source_id": "rss-arxiv-ai",
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06285v1",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "papers"
+        }
+      ]
+    },
+    {
+      "id": "N046",
+      "category": "产品发布",
+      "headline": "AWS 联手 Anthropic 与 OpenAI，首次支持将前沿闭源大模型直接搬进企业自有数据中心",
+      "one_liner": "针对金融、政务与核心军工客户严苛的数据不出域合规要求，AWS 联合 Anthropic 与 OpenAI 推出本地化专属算力机柜方案，首次允许在客户自有数据中心物理边界内运行前沿旗舰模型。",
+      "adong_note": "",
+      "primary_url": "https://www.aibase.com/zh/news/32691",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "大模型"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32691",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N038",
+      "category": "产品发布",
+      "headline": "OpenAI 最新运营数据披露：ChatGPT 全球周活跃用户突破 12 亿",
+      "one_liner": "在发布满四周年节点，最新披露数据显示 ChatGPT 全球周活跃用户数（WAU）已正式跨过 12 亿大关，搜索、语音与长程任务智能体成为核心使用时长增长极。",
+      "adong_note": "",
+      "primary_url": "https://www.163.com/dy/article/LD9SN4RE05119FMA.html?spss=dy_author",
+      "primary_source": "极客公园",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "开源",
+        "大模型",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-jikegongyuan",
+          "name": "极客公园",
+          "url": "https://www.163.com/dy/article/LD9SN4RE05119FMA.html?spss=dy_author",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N039",
+      "category": "产品发布",
+      "headline": "谷歌推出 AI 游戏原型创作工具 Pillowfort，支持手绘草图一键生成可玩交互关卡",
+      "one_liner": "谷歌发布低门槛游戏创作实验产品 Pillowfort，用户只需上传纸面或平板手绘的角色与关卡草图，系统即可自动绑定物理碰撞、操控逻辑并生成可直接上手试玩的互动小游戏。",
+      "adong_note": "",
+      "primary_url": "https://www.ithome.com/1/036/690.htm",
+      "primary_source": "IT之家",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/690.htm",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N048",
+      "category": "产品发布",
+      "headline": "字节即梦 PC 桌面客户端正式上线，内置本地创作 Agent 与多轨资产管理工作台",
+      "one_liner": "字节跳动旗下 AI 视觉与视频平台即梦正式推出独立 PC 客户端，新增可管理本地素材工程目录的创作 Agent，支持长短片分镜批量生成与桌面专业剪辑流衔接。",
+      "adong_note": "",
+      "primary_url": "https://www.aibase.com/zh/news/32687",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "Agent",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32687",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N060",
+      "category": "产品发布",
+      "headline": "自动化测试平台 Momentic 接入 GPT-6.2 Sol 与 GPT-6 Luna，随前端改版自适应修补测试流",
+      "one_liner": "OpenAI 披露企业案例 Momentic：借助 GPT-6.2 Sol 的深层故障归因与 GPT-6 Luna 的高速执行，其测试智能体可在应用界面更新后自动调整端到端测试用例并完成回归排查。",
+      "adong_note": "",
+      "primary_url": "https://openai.com/business/customer-stories/momentic",
+      "primary_source": "OpenAI News",
+      "tier": "official",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "Agent"
+      ],
+      "sources": [
+        {
+          "source_id": "rss-openai",
+          "name": "OpenAI News",
+          "url": "https://openai.com/business/customer-stories/momentic",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "official"
+        }
+      ]
+    },
+    {
+      "id": "N034",
+      "category": "行业动态",
+      "headline": "字节 Seed 团队首次公开大模型技术路线：明确不做外部模型蒸馏，重仓原生 Scaling 与物理世界",
+      "one_liner": "字节跳动豆包大模型核心研究部门 Seed 首次系统阐述长期研发原则，明确拒绝依赖蒸馏外部强模型输出走捷径，将算力与人才集中投向原生预训练强化扩展、真实物理世界交互及 AI 制药。",
+      "adong_note": "",
+      "primary_url": "https://www.aibase.com/zh/news/32704",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "大模型",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32704",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N045",
+      "category": "行业动态",
+      "headline": "小鹏人形机器人 IRON 明确量产售卖时间表：单台定价超 30 万元，拟于 2027 年下半年开售",
+      "one_liner": "小鹏汽车披露旗下自研人形机器人 IRON 的商业化推进计划，受限于高自由度灵巧手与端侧算力模组硬件成本，预计量产售价将超过 30 万元人民币，目标 2027 年下半年面向外部客户交付。",
+      "adong_note": "",
+      "primary_url": "https://www.aibase.com/zh/news/32694",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "机器人"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32694",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N087",
+      "category": "行业动态",
+      "headline": "元点科技在北京全球首发物理 AI 操作系统 Matrix OS 1.0，推进具身数据规模化生产",
+      "one_liner": "元点科技（SCALEFORCE）正式发布面向具身智能与物理 AI 的底层操作系统 Matrix OS 1.0，标准化多模态传感器同步采集、仿真资产映射与真机数据质检管线。",
+      "adong_note": "",
+      "primary_url": "https://www.qbitai.com/2026/12/514476.html",
+      "primary_source": "量子位 RSS",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "",
+      "focus_hits": [
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "rss-qbitai",
+          "name": "量子位 RSS",
+          "url": "https://www.qbitai.com/2026/12/514476.html",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        },
+        {
+          "source_id": "ainav-liangziwei",
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514476.html",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N035",
+      "category": "行业动态",
+      "headline": "ChatGPT 调整外链跳转机制引发统计乌龙，导致 Statcounter 全球 AI 流量份额数据失真",
+      "one_liner": "因 ChatGPT 近期修改了客户端打开外部网页链接时的 Referrer 标头传递策略，第三方流量统计机构 Statcounter 抓取到的 AI 助手引流市场份额出现剧烈异常波动。",
+      "adong_note": "",
+      "primary_url": "https://www.ithome.com/1/036/725.htm",
+      "primary_source": "IT之家",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "机器人",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/725.htm",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N007",
+      "category": "政策监管",
+      "headline": "DeepSeek 首次发布开源 AI 风险管控框架文件：设立三道“防线”，高危前沿能力或限制开源",
+      "one_liner": "DeepSeek 正式公布开源模型安全与风险分级管控文件，围绕研发评估、部署缓冲与外部滥用阻断设立三道防线，明确当未来模型在网安、生化等维度跨过特定风险阈值时将采取限制开源措施。",
+      "adong_note": "非常关键的风向标：连开源最彻底的 DeepSeek 都提前把“限制开源触发条件”写成白纸黑字的制度了——一方面是对冲海外监管口实，另一方面也说明下一代内部模型的攻防能力确实到了需要设保险丝的级别。",
+      "primary_url": "https://www.aibase.com/zh/news/32701",
+      "primary_source": "AIbase",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "",
+      "focus_hits": [
+        "开源",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-aibase",
+          "name": "AIbase",
+          "url": "https://www.aibase.com/zh/news/32701",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        },
+        {
+          "source_id": "ainav-ithome",
+          "name": "IT之家",
+          "url": "https://www.ithome.com/1/036/622.htm",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N040",
+      "category": "政策监管",
+      "headline": "以攻制攻：安全研究者设计针对自动化渗透黑客 Agent 的反向蜜罐防御机制",
+      "one_liner": "面对大模型智能体被用于全自动扫描与漏洞利用的趋势，研究者在 Hacker News 展示了利用提示注入与虚假状态诱导反向瘫痪攻击者黑客 Agent 上下文的蜜罐实验。",
+      "adong_note": "",
+      "primary_url": "https://github.com/NebuSec/ArtexPot",
+      "primary_source": "Hacker News",
+      "tier": "opensource",
+      "author": "_____k",
+      "resonance_count": 1,
+      "heat_badge": "72 pts",
+      "focus_hits": [
+        "Agent"
+      ],
+      "sources": [
+        {
+          "source_id": "hot-hn",
+          "name": "Hacker News",
+          "url": "https://github.com/NebuSec/ArtexPot",
+          "heat": 72,
+          "heat_unit": "pts",
+          "tier": "opensource"
+        }
+      ]
+    },
+    {
+      "id": "N021",
+      "category": "重磅观点",
+      "headline": "Replit CEO 透露平台任务跨度质变：用户已开始将整周级别的软件项目交给 Agent 独立推进",
+      "one_liner": "Replit 创始人 Amjad Masad 分享平台最新使用趋势称，越来越多开发者不再只让 AI 生成单文件片段，而是把持续一周体量的完整项目开发与调试委派给 Agent 并取得高交付成功率。",
+      "adong_note": "",
+      "primary_url": "https://x.com/amasad/status/2128602747851116555",
+      "primary_source": "X · 建设者",
+      "tier": "builders",
+      "author": "Amjad Masad",
+      "resonance_count": 1,
+      "heat_badge": "164 赞",
+      "focus_hits": [
+        "Agent",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "builders-x",
+          "name": "X · 建设者",
+          "url": "https://x.com/amasad/status/2128602747851116555",
+          "heat": 164,
+          "heat_unit": "赞",
+          "tier": "builders"
+        }
+      ]
+    },
+    {
+      "id": "N084",
+      "category": "重磅观点",
+      "headline": "“辞掉科技大厂工作全职用 AI 独立开发”冲上 HN 热榜，390 赞热议一人公司真实存活率",
+      "one_liner": "一位前大厂工程师在 Hacker News 复盘离职后借助 Coding Agent 独立构建商业软件的全过程账单与获客坑点，引发超 220 条关于“AI 降低开发门槛却抬高分发门槛”的深度争鸣。",
+      "adong_note": "",
+      "primary_url": "https://drawsolve.com/blog/building-with-ai",
+      "primary_source": "Hacker News",
+      "tier": "opensource",
+      "author": "James_Stryker_D",
+      "resonance_count": 1,
+      "heat_badge": "390 pts",
+      "focus_hits": [
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "hot-hn",
+          "name": "Hacker News",
+          "url": "https://drawsolve.com/blog/building-with-ai",
+          "heat": 390,
+          "heat_unit": "pts",
+          "tier": "opensource"
+        }
+      ]
+    },
+    {
+      "id": "N081",
+      "category": "产业观察",
+      "headline": "对标 200 亿美元独角兽 Mercor，中国高阶专家数据与 RL 环境服务商跑出 10 倍增长",
+      "one_liner": "随着基模竞争全面转入博士级推理与可执行 Agent 环境强化学习，招募程序员、科研人员构建高难度可验证训练数据的中国新型数据玩家迎来爆发，头部团队年营收实现 10 倍跃升。",
+      "adong_note": "",
+      "primary_url": "https://www.qbitai.com/2026/12/514545.html",
+      "primary_source": "量子位",
+      "tier": "media",
+      "author": "",
+      "resonance_count": 2,
+      "heat_badge": "",
+      "focus_hits": [
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "ainav-liangziwei",
+          "name": "量子位",
+          "url": "https://www.qbitai.com/2026/12/514545.html",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        },
+        {
+          "source_id": "rss-qbitai",
+          "name": "量子位 RSS",
+          "url": "https://www.qbitai.com/2026/12/514545.html",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "media"
+        }
+      ]
+    },
+    {
+      "id": "N043",
+      "category": "产业观察",
+      "headline": "百万级 GitHub PR 实证挖掘：不同 AI 编程智能体的 Emoji 偏好已构成高准度“模型指纹”",
+      "one_liner": "研究人员分析 GitHub 上由各类 Coding Agent 提交的数百万份 Pull Request 描述发现，不同底层模型与工具在 Emoji 选择位置和组合频率上高度固化，可作为识别代码来源的统计指纹。",
+      "adong_note": "",
+      "primary_url": "https://arxiv.org/abs/2612.06172v1",
+      "primary_source": "arXiv cs.AI",
+      "tier": "papers",
+      "author": "",
+      "resonance_count": 1,
+      "heat_badge": "",
+      "focus_hits": [
+        "Agent",
+        "AI 编程"
+      ],
+      "sources": [
+        {
+          "source_id": "rss-arxiv-ai",
+          "name": "arXiv cs.AI",
+          "url": "https://arxiv.org/abs/2612.06172v1",
+          "heat": null,
+          "heat_unit": "",
+          "tier": "papers"
+        }
+      ]
+    }
+  ],
+  "sources_telemetry": [
+    {
+      "source_id": "ainav-36kr",
+      "source_name": "36氪",
+      "group_id": "cn-ai",
+      "article_count": 20,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-liangziwei",
+      "source_name": "量子位",
+      "group_id": "cn-ai",
+      "article_count": 10,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-jiqizhixing",
+      "source_name": "机器之心",
+      "group_id": "cn-ai",
+      "article_count": 20,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-baai",
+      "source_name": "智源社区",
+      "group_id": "cn-ai",
+      "article_count": 24,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-hellogithub",
+      "source_name": "HelloGitHub",
+      "group_id": "cn-ai",
+      "article_count": 20,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-xinzhiyuan",
+      "source_name": "新智元",
+      "group_id": "cn-ai",
+      "article_count": 20,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-aibase",
+      "source_name": "AIbase",
+      "group_id": "cn-ai",
+      "article_count": 25,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-ithome",
+      "source_name": "IT之家",
+      "group_id": "cn-ai",
+      "article_count": 25,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "ainav-jikegongyuan",
+      "source_name": "极客公园",
+      "group_id": "cn-ai",
+      "article_count": 20,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "builders-x",
+      "source_name": "X · 建设者",
+      "group_id": "builders-x",
+      "article_count": 25,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "builders-podcasts",
+      "source_name": "播客 · 建设者",
+      "group_id": "builders-podcasts",
+      "article_count": 1,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "hf-papers",
+      "source_name": "HF Daily Papers",
+      "group_id": "hf-papers",
+      "article_count": 20,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "hot-github",
+      "source_name": "GitHub Trending",
+      "group_id": "dev-hot",
+      "article_count": 14,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "hot-hn",
+      "source_name": "Hacker News",
+      "group_id": "dev-hot",
+      "article_count": 7,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "rss-openai",
+      "source_name": "OpenAI News",
+      "group_id": "rss-curated",
+      "article_count": 18,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "rss-github-blog",
+      "source_name": "GitHub Blog",
+      "group_id": "rss-curated",
+      "article_count": 10,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "rss-arxiv-ai",
+      "source_name": "arXiv cs.AI",
+      "group_id": "rss-curated",
+      "article_count": 18,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "rss-qbitai",
+      "source_name": "量子位 RSS",
+      "group_id": "rss-curated",
+      "article_count": 10,
+      "status": "ok",
+      "note": "",
+      "fetched_at": "2026-12-04 14:47:36"
+    },
+    {
+      "source_id": "rss-geekpark",
+      "source_name": "极客公园 RSS",
+      "group_id": "rss-curated",
+      "article_count": 18,
+      "status": "fallback_cache",
+      "note": "实时拉取异常（请求超时（网络较慢或海外源需代理）），已回退上次缓存快照",
+      "fetched_at": "2026-12-03 08:33:55"
+    }
+  ]
+}

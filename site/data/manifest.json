@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-03 08:39:15",
-  "total_days": 7,
-  "total_items": 240,
-  "latest_date": "2026-12-03",
+  "generated_at": "2026-12-04 14:52:12",
+  "total_days": 8,
+  "total_items": 275,
+  "latest_date": "2026-12-04",
   "days": [
+    {
+      "date": "2026-12-04",
+      "weekday": "周五",
+      "update_time": "2026-12-04 14:47:36",
+      "daily_take": "今天国产开源基座把“超大总量”和“极致稀疏单卡部署”两头都捅破了：MiniMax 甩出 2.74 万亿参数原生多模态 MoE 大模型 M4（百万上下文且已在昇腾跑通），阿里紧跟着开源每次仅激活 3B 参数的 Qwen4-35B-A3B，量化后消费级单卡就能跑出逼近千亿模型的效果；与此同时，一贯激进开源的 DeepSeek 首次发文件划出三道安全防线，明确对前沿高风险模型保留限制开源的刹车片，字节 Seed 也首次公开表态“绝不蒸馏、死磕原生 Scaling”。开源拼完性价比之后，真正的较量已经进到原创预训练底牌与形式化安全护栏。",
+      "selected_count": 35,
+      "raw_articles": 325,
+      "multi_source_clusters": 39,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-03",
       "weekday": "周四",
