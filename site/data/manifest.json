@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-04 14:52:12",
-  "total_days": 8,
-  "total_items": 275,
-  "latest_date": "2026-12-04",
+  "generated_at": "2026-12-05 18:10:58",
+  "total_days": 9,
+  "total_items": 310,
+  "latest_date": "2026-12-05",
   "days": [
+    {
+      "date": "2026-12-05",
+      "weekday": "周六",
+      "update_time": "2026-12-05 18:05:19",
+      "daily_take": "今天三条主线同时指向“去算力迷信”：Anthropic 罕见公开预训练 Loss 曲线，指出今年多数 Claude 模型训练算力低于 10²⁶ FLOPs、近期能力跃升主要来自算法改进；底层软件栈出现杭州开发者耗时 8 年手搓的开源 CUDA 替代方案，同卡实测反超官方 TensorRT；端侧开源模型 MiniCPM5-15B-A2.5B 仅激活 2.5B 参数就摸到奥数金牌线，腾讯也同步开放混元 Hy4 数学原始思维链并开源幻觉率 9.5% 的 HyProver 证明系统。与此同时，Skill 正在打通代码 Agent、权重编辑与具身机器人，而 3 人团队靠 Agent 冲到 8000 万美元年化营收与印度 20 年软件学院停办同日出现，把效率红利与岗位、安全、智力债务的剪刀差拉到了明面上。",
+      "selected_count": 35,
+      "raw_articles": 317,
+      "multi_source_clusters": 26,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-04",
       "weekday": "周五",
