@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-05 18:10:58",
-  "total_days": 9,
-  "total_items": 310,
-  "latest_date": "2026-12-05",
+  "generated_at": "2026-12-06 12:30:18",
+  "total_days": 10,
+  "total_items": 345,
+  "latest_date": "2026-12-06",
   "days": [
+    {
+      "date": "2026-12-06",
+      "weekday": "周日",
+      "update_time": "2026-12-06 12:26:25",
+      "daily_take": "今天最重磅的信号来自密码学与监管双线收紧：Anthropic 与 OpenAI 罕见联合发声，披露尚未发布的内部模型发现了互联网加密算法漏洞，强烈呼吁加快转向后量子密码学，也把缺乏中心化升级通道的加密货币推向“换锁”焦虑；同日据报欧盟委员会计划最早本月对两家启动首批 AI Act 正式调查。技术与开源侧同样没有周末松懈——1770 亿参数模型在 12GB 内存 iPhone 上跑出百万上下文每秒 10 token，谷歌 AI 批量复核 28,000 篇论文重验 2,300 年人类数学史，陶哲轩也在美国国会演讲预警 AI 解开黎曼猜想的冲击；开发者社区里，Mistral 面向大型代码库推出编程 Agent Mistral Vibe，awesome-design-md（+1,600 Star）与跨硬件推理引擎 Strata（+804 Star）霸榜 GitHub。",
+      "selected_count": 35,
+      "raw_articles": 321,
+      "multi_source_clusters": 22,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-05",
       "weekday": "周六",
