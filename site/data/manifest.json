@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-06 12:30:18",
-  "total_days": 10,
-  "total_items": 345,
-  "latest_date": "2026-12-06",
+  "generated_at": "2026-12-07 11:15:30",
+  "total_days": 11,
+  "total_items": 380,
+  "latest_date": "2026-12-07",
   "days": [
+    {
+      "date": "2026-12-07",
+      "weekday": "周一",
+      "update_time": "2026-12-07 11:11:47",
+      "daily_take": "周一头条直接把周末的密码学预警推向升级：消息称美国国家安全局（NSA）拟对 AI 密码学研究实施大范围限制，谷歌、OpenAI 与 Anthropic 已暂停相关研究；国内合规侧，公安部网安局通报 2026 年大模型监督检查显示超六成企业在训练数据环节存在问题。算力与科研同样动作密集——摩尔线程交付并点亮 2 万卡全功能 GPU 集群刷新单体纪录，SiPearl 与 Axelera AI 推出欧洲首款主权 AI 服务器；UC Berkeley 与 NVIDIA 用编码代理迭代改写教师代码，将 11 项单任务平均成功率从 34.5% 拉升至 98.0%，谷歌也跑完 47 万次机器人实验总结 7 条具身 Harness 法则。应用市场则加速出清与立规：估值 1 亿美元的氛围编程平台 Anything 关停，YouTube 将纯 AI 生成音乐踢出订阅分成池。",
+      "selected_count": 35,
+      "raw_articles": 318,
+      "multi_source_clusters": 36,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-06",
       "weekday": "周日",
