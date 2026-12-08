@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-07 11:15:30",
-  "total_days": 11,
-  "total_items": 380,
-  "latest_date": "2026-12-07",
+  "generated_at": "2026-12-08 10:41:11",
+  "total_days": 12,
+  "total_items": 417,
+  "latest_date": "2026-12-08",
   "days": [
+    {
+      "date": "2026-12-08",
+      "weekday": "周二",
+      "update_time": "2026-12-08 10:38:52",
+      "daily_take": "今天行业最鲜明的对照落在“推理工程极限降本”与“商业留存现实拷问”之间：工程侧，GitHub 发布 Copilot Fusion，每轮动态编排模型、工作流与推理强度，登顶编程 Agent 榜单的同时把成本压到三分之一；MiniMax 开源 MFlashKV，借助国产 SSD 将 KV Cache 成本压降约 99% 并适配华为昇腾 950DT；阿里推出视频模型 HappyWan，支持单次直出 45 秒成片且 API 最低每秒 0.3 元；英伟达、微软与 OpenAI 则宣布结盟打破智能体数据壁垒。另一边，哈佛研究泼下冷水——美国仅 2.9% 消费者为 AI 付费，头部应用一年留存率暴跌超五成；斯坦福实测 23 款 Agent 日常任务最强仅完成一半，OpenAI 首席科学家也罕见警告预训练大爆发在即、人类需设立停止点。",
+      "selected_count": 37,
+      "raw_articles": 315,
+      "multi_source_clusters": 34,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-07",
       "weekday": "周一",
