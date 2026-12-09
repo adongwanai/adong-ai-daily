@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-08 10:41:11",
-  "total_days": 12,
-  "total_items": 417,
-  "latest_date": "2026-12-08",
+  "generated_at": "2026-12-09 09:48:08",
+  "total_days": 13,
+  "total_items": 452,
+  "latest_date": "2026-12-09",
   "days": [
+    {
+      "date": "2026-12-09",
+      "weekday": "周三",
+      "update_time": "2026-12-09 09:46:12",
+      "daily_take": "今天的大厂动作、模型发布与安全呼声几乎在同一天拉满：组织侧，字节跳动宣布架构调整，CEO 梁汝波直接兼任大模型负责人；多模态与世界模型赛道密集上新——苹果发布实时交互视频实验模型 FastFrames 将响应延迟压至最低 14 毫秒，谷歌发布支持分层编辑的 Nano Banana 3，李飞飞团队公开世界模型技术报告并宣布开源，AI 视频平台 Higgsfield 估值四个月翻近三倍逼近 150 亿美元。生态与安全同样暗流涌动：OpenAI 与英伟达官宣“Agent 共享上下文”联盟但谷歌与 Anthropic 缺席，OpenAI 与微软联手用 AI 化解 .NET 严重安全危机，微软总裁、Anthropic CEO 与奥特曼则同日发出强制安全测试与减速预警。",
+      "selected_count": 35,
+      "raw_articles": 322,
+      "multi_source_clusters": 27,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-08",
       "weekday": "周二",
