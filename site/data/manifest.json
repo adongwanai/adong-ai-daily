@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-09 09:48:08",
-  "total_days": 13,
-  "total_items": 452,
-  "latest_date": "2026-12-09",
+  "generated_at": "2026-12-10 09:23:02",
+  "total_days": 14,
+  "total_items": 489,
+  "latest_date": "2026-12-10",
   "days": [
+    {
+      "date": "2026-12-10",
+      "weekday": "周四",
+      "update_time": "2026-12-10 09:20:50",
+      "daily_take": "今天三条硬消息勾勒出年底 AI 行业的真正张力：监管侧，美国《SAFE AI Act》草案全文公布，拟对 10²⁶ 算力前沿模型配备驻场检查员，研究者警告严格责任条款恐抑制开放权重发布；生态侧，谷歌首次全面放开企业级 Agent 平台，直接把 OpenAI 与 Claude 当插件接入；技术与模型侧，罗福莉公开小米 MiMiMo 技术（7,000 亿参数仅增 0.74% 参数量）并预告 MiMo-V3 开源，HN 上直接训练神经网络权重的基础模型 Theta 狂揽 478 赞，OpenAI 曝光下一代内部模型 GPT-6.3 并发布 ChatGPT/Codex 水电排放报告。另一边，华为盘古传出管理回归基础研发，Anthropic 与苹果同步加码机器人硬件，而 RoboEscape 密室逃脱最强仅 18.8% 的实测也提醒行业：物理 AI 的长程闭环才刚起步。",
+      "selected_count": 37,
+      "raw_articles": 321,
+      "multi_source_clusters": 29,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-09",
       "weekday": "周三",
