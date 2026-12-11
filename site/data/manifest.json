@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-10 09:23:02",
-  "total_days": 14,
-  "total_items": 489,
-  "latest_date": "2026-12-10",
+  "generated_at": "2026-12-11 18:04:09",
+  "total_days": 15,
+  "total_items": 526,
+  "latest_date": "2026-12-11",
   "days": [
+    {
+      "date": "2026-12-11",
+      "weekday": "周五",
+      "update_time": "2026-12-11 18:01:52",
+      "daily_take": "今天科技圈最尖锐的冲突集中在“开放权重保卫战”：紧接美国《SAFE AI Act》草案公布，Hacker News 热帖《美国政府与前沿实验室是否在联手扼杀开放权重模型？》狂揽 589 赞，Replit CEO Amjad Masad 效仿 90 年代 RSA 抗议把开源权重印上 T 恤（1,887 赞），YC CEO Garry Tan 公开呼吁保住开放权重合法性；与此同时，OpenRouter 数据显示海外用户正大举转向低价中国开源模型。技术与开源侧全线开花——北大与阿里开源 SparkStreamer 把 33B 音视频生成塞进单张游戏显卡，OpenAI 攻破一半杨振宁相关世纪悬念获诺奖得主背书，国产触觉操作模型、世界模型与 4B 百毫秒视频理解模型集中爆发；企业落地侧，字节跳动曝光最高每月 1,500 美元的 AI 办公额度新政，Anthropic 内部模型 Model 7 也首度流出。",
+      "selected_count": 37,
+      "raw_articles": 325,
+      "multi_source_clusters": 30,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-10",
       "weekday": "周四",
