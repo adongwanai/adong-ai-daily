@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-13 10:21:45",
-  "total_days": 16,
-  "total_items": 563,
-  "latest_date": "2026-12-13",
+  "generated_at": "2026-12-14 09:04:59",
+  "total_days": 17,
+  "total_items": 600,
+  "latest_date": "2026-12-14",
   "days": [
+    {
+      "date": "2026-12-14",
+      "weekday": "周一",
+      "update_time": "2026-12-14 09:02:14",
+      "daily_take": "今日 AI 产业呈现两条互相咬合的主线：一是算力封堵与成本协同倒逼底座重构——美国商务部将海外数据中心 1,200 万 TPP 纳入许可封堵绕行路径，国内厂商随即在国产芯片适配（DeepSeek/Kimi/MiniMax 牵手昇腾）、异构混推（商汤称性价比最高达海外主流方案 3 倍）与跨厂模型路由（MiniMax 订阅直接上线 DeepSeek Flash 省 72%–77%）三条线同步突围；二是智能体能力与风险双双跨过实战门槛——AI Agent 攻破 HDMI HDCP 2.x 加密、超进化推出 20 代自进化研究系统、Devin 两年做到 13 亿美元体量，而物理世界中的人形全身操作“大考”却把 Astra 压到不足 5% 成功率，数字世界的高速自治与物理世界的真实泛化仍在剧烈分化。",
+      "selected_count": 37,
+      "raw_articles": 317,
+      "multi_source_clusters": 38,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-13",
       "weekday": "周日",
