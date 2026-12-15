@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-14 09:04:59",
-  "total_days": 17,
-  "total_items": 600,
-  "latest_date": "2026-12-14",
+  "generated_at": "2026-12-15 09:02:35",
+  "total_days": 18,
+  "total_items": 638,
+  "latest_date": "2026-12-15",
   "days": [
+    {
+      "date": "2026-12-15",
+      "weekday": "周二",
+      "update_time": "2026-12-15 09:00:21",
+      "daily_take": "今日全球 AI 呈现三条高度交汇的主线：一是智能体产品全面接管操作系统与真实世界动作入口——DeepSeek V4.1 Flash-1214 强化长程复杂任务执行，ChatGPT Skydive 切入 AI 操控电脑入口，谷歌 Gemini Agent 开始替用户打电话购物，TRAE 上线 Agent Team 打破单 Session 局限；二是安全攻防与联邦级监管同步骤然收紧——微软软件漏洞后美国约 80 个各级政府机构遭 AI 黑客攻击，英特尔示警 RSA 等加密防线承压，arXiv 新论文直面失控智能体群遏制难题，美国两党参议员顺势抛法案拟授权商务部审查闭源实验室并叫停高风险发布，OpenAI 亦开始讨论以独立保险定价失控风险；三是算力与生成模型继续向极限规模冲刺——Oracle 得州 GW 级园区竣工、可灵 Kling 4.5 Preview 实现 45 秒直出、字节 Seed3D 3.0 推至 4K 几何与 8K 纹理，而一线建设者则在提醒：在多 Agent 泛滥的当下，真正的护城河是品味、Skill 资产与确定性测试集。",
+      "selected_count": 38,
+      "raw_articles": 318,
+      "multi_source_clusters": 30,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-14",
       "weekday": "周一",
