@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-15 09:02:35",
-  "total_days": 18,
-  "total_items": 638,
-  "latest_date": "2026-12-15",
+  "generated_at": "2026-12-16 09:02:26",
+  "total_days": 19,
+  "total_items": 676,
+  "latest_date": "2026-12-16",
   "days": [
+    {
+      "date": "2026-12-16",
+      "weekday": "周三",
+      "update_time": "2026-12-16 09:00:17",
+      "daily_take": "今日全球 AI 格局呈现三条强烈信号：一是前沿实验室与政府监管同步走向深水区——OpenAI 主动提议设立联邦 AI 监管机构并致信澳总理提供网络安全模型，Anthropic 呼吁各国明年立法强制驻场安全评估，同时新型自复制病毒已盯上 AI 编程助手配置文件；二是算力金融化与芯片多元化双线提速——曝英伟达为甲骨文 AI 基建提供 157 亿美元融资并延长账期担保，海光推出 3,000W/288GB 显存的深算四号 DCU-4G，DeepSeek 开源最新 Flash 模型更首次实现英伟达与华为昇腾混合训练；三是“决策模型”与“可编程世界模型”成为新赛道——谷歌发 Gemini Decision 2、英伟达开源 8B Nemotron 3.5 Decision 对打决策模型，阿里 HappyOyster 1.5、Genmo 45B Mochi 2、HiDream Video 与开源 Python 3D 生成模型 Dust 集体把生成能力推向实时交互与可编辑工程闭环。",
+      "selected_count": 38,
+      "raw_articles": 321,
+      "multi_source_clusters": 23,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-15",
       "weekday": "周二",
