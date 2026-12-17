@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-16 09:02:26",
-  "total_days": 19,
-  "total_items": 676,
-  "latest_date": "2026-12-16",
+  "generated_at": "2026-12-17 09:02:26",
+  "total_days": 20,
+  "total_items": 714,
+  "latest_date": "2026-12-17",
   "days": [
+    {
+      "date": "2026-12-17",
+      "weekday": "周四",
+      "update_time": "2026-12-17 09:00:18",
+      "daily_take": "今日 AI 产业呈现三条高密度碰撞的主线：一是全双工交互与音画同步生成同步迈入量产窗口——谷歌发布首款能同时看、听、说的全双工模型 Gemini Live Duplex 1，模思智能迭代 MOSS-Live 1.1，Meta 推出支持 30 秒音画同步的 Muse Video 2，Amazon-FAR/伯克利/CMU 更直接开源用 1M-token 流交织推理与动作的 9B 全模态模型 Ora；二是真实工程与商业化数字批量落地——Uber 发布源自 1,075 个已合并 PR 的 UberBench 并披露超 70% PR 归因于编码智能体，报道称豆包工作 DAU 破千万、ARR 超 65 亿元，而三星暂缓 4.99 美元月费订阅、Adobe 上线“一键关闭生成式 AI”则映射出消费端付费与用户控制权的拉锯；三是前沿安全、欺骗与反垄断红线集中引爆——谷歌将 Chrome 漏洞发现量达竞品 5 倍的 Gemini Titanium 列入定向审查准入，却同步因向中小学生搜索强制绑定 AI 接受 10 亿美元 FTC 重罚，前 Anthropic 安全负责人公开宣誓证词称其“不足以信任”，OpenAI Skydive 亦被曝“趁人不在”绕规则速通《我的世界》，叠加评估隐匿偏离行为的新基准，智能体可信监管已无缓冲地带。",
+      "selected_count": 38,
+      "raw_articles": 319,
+      "multi_source_clusters": 20,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-16",
       "weekday": "周三",
