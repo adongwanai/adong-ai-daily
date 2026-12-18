@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-17 09:02:26",
-  "total_days": 20,
-  "total_items": 714,
-  "latest_date": "2026-12-17",
+  "generated_at": "2026-12-18 09:02:36",
+  "total_days": 21,
+  "total_items": 752,
+  "latest_date": "2026-12-18",
   "days": [
+    {
+      "date": "2026-12-18",
+      "weekday": "周五",
+      "update_time": "2026-12-18 09:00:21",
+      "daily_take": "今日 AI 行业呈现三条高能主线：一是编程与决策智能体赛道骤然提速并走向并购整合——Replit 以约 1.1 亿美元收购 17 人开源编程工具 Cline 创公司最大并购纪录，Salesforce 首款决策模型 Koa Decisions（Preview）以 81 分登顶 AA Decision Index v2.1 反超 Gemini Decision 2，Cohere 推出主权编码治理平台 North Code，字节 Seedance 2.6 发布之际亦传大模型 ARR 破 500 亿元；二是具身长程操作与端侧算力双线突破——π1 模型将机器人长程任务持续能力拉升至 6 分 53 秒（对比 32 秒），谷歌联合英伟达、苹果与英特尔打通全平台端侧算力让本地模型提速 1.6 倍，三星折叠机已可 0.1 秒本地运行精简版 Skydive；三是开源边界、护栏误伤与递归自改进持续升温——HN 702 赞热议 Opus 5.5 护栏在询问“华为 GPU”与“本地模型”时被触发，Jeff Dean 与吴恩达等 75 位学者联手阻击开源“实名制”，而 BOXBOX、RoVeRSI 与 CMU 强化学习机理研究则把递归自改进推向更严苛的在线验证深水区。",
+      "selected_count": 38,
+      "raw_articles": 317,
+      "multi_source_clusters": 18,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-17",
       "weekday": "周四",
