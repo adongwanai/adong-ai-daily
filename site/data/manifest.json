@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-18 09:02:36",
-  "total_days": 21,
-  "total_items": 752,
-  "latest_date": "2026-12-18",
+  "generated_at": "2026-12-19 09:03:53",
+  "total_days": 22,
+  "total_items": 790,
+  "latest_date": "2026-12-19",
   "days": [
+    {
+      "date": "2026-12-19",
+      "weekday": "周六",
+      "update_time": "2026-12-19 09:01:24",
+      "daily_take": "今日 AI 产业呈现三条棱角分明的主线：一是全双工实时交互与高速编程模型正面交锋——OpenAI 深夜推出支持同时听、说、看的 GPT-Live-1.2 语音模型直面谷歌 Duplex，谷歌随即发布比 Hydrogen 更快更省、xhigh 编程提速达 2 倍的 Gemini Helium，而 CounterPoint 披露 2026Q3 Anthropic 以 45.6% 份额领跑全球大模型营收且单用户月收入约为 OpenAI 的 7 倍，揭示企业级高黏性付费正在主导格局；二是单机/集群推理效率迎来工程突围——UC Berkeley 推出 FreeToken 让 RTX 4060 8GB 跑起 350 亿参数大模型（RTX 5090 达 83 Token/s），Tether 旗下开源 C++ 引擎 QVAC Grid 在 8×B300 单流跑出 509 tok/s（SGLang 的 2.6 倍），B 站则基于华为昇腾 NPU 完成 IndexTTS 2.5 原生训练；三是智能体架构与评测迎来集体祛魅——剑桥与 Google Cloud 研究证实优化后的单智能体在最新模型上持平或胜过多智能体且成本最多低 3 倍，OpenAI 内部测试显示研究员识别 AI 科研关键决策的正确率仅刚过半，HN 475 赞热议《谎言、该死的谎言与 AI 基准》，欧洲民调超九成受访者支持放缓 AI 速度，泡沫与盲从正加速退潮。",
+      "selected_count": 38,
+      "raw_articles": 321,
+      "multi_source_clusters": 21,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-18",
       "weekday": "周五",
