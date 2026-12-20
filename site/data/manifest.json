@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-19 09:03:53",
-  "total_days": 22,
-  "total_items": 790,
-  "latest_date": "2026-12-19",
+  "generated_at": "2026-12-21 07:45:34",
+  "total_days": 23,
+  "total_items": 828,
+  "latest_date": "2026-12-20",
   "days": [
+    {
+      "date": "2026-12-20",
+      "weekday": "周日",
+      "update_time": "2026-12-21 07:43:33",
+      "daily_take": "今日 AI 生态爆发三场标志性拉锯与突破：一是 Anthropic 同日抛出“矛与盾”引爆全网震荡——一边开源专为 AI Coding 设计的类 Rust 新编程语言 Rattle（内置 AnTT 定理证明器与 x86 形式化模型），一边全面限制 Claude 协助外部开展大模型训练研究，随即遭到英伟达官号公开质疑，开源社区更掀起“MIT + No Claude”许可证反击，已有超 800 个仓库火速跟进；二是开源小模型与国产底层算力双线反攻——Meta 开源单卡可跑的 30B 模型在编程跑分追平 2.8T Kimi，华为盘古重写三大核心算子在昇腾最高提速 3.5 倍并全量开源，美国加码 EDA 管制之际国产光子仿真引擎宣布开源，百度亦发布 0.9B 的 PaddleOCR-VL-1.8；三是科研与基础软件正承受 AI 加速的真实反冲——陶哲轩借助 AI 一天连发 3 篇论文并用 35 页详解 AI 的 5 页证明，Linux 社区“二号人物”坦言 AI 翻出几十年代码旧账让维护者未来 18 个月很难熬，而曾充当大批模型训练书库的安娜档案馆也正式落幕。",
+      "selected_count": 38,
+      "raw_articles": 320,
+      "multi_source_clusters": 15,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-19",
       "weekday": "周六",
