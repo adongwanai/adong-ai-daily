@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-21 07:45:54",
-  "total_days": 23,
-  "total_items": 828,
-  "latest_date": "2026-12-20",
+  "generated_at": "2026-12-21 09:03:21",
+  "total_days": 24,
+  "total_items": 866,
+  "latest_date": "2026-12-21",
   "days": [
+    {
+      "date": "2026-12-21",
+      "weekday": "周一",
+      "update_time": "2026-12-21 09:01:18",
+      "daily_take": "新一周开局，AI 资本、硬件底层与前沿能力同步爆出重磅分化信号：一是万亿估值与信贷收紧同框上演——Anthropic 传首次跨过 2 万亿美元估值门槛、马斯克 600 亿美元买下 Cursor 之际，《金融时报》披露因信用疑虑加深，贷款方要求 OpenAI 接受最短约 3 年还款期，令其约 6,000 亿美元算力投资融资承压，同时《纽约时报》头版起底英伟达多年游说稀释芯片出口管制；二是基础科研与架构双双刷新边界——OpenAI 宣称再破一道千禧年难题“BSD 秩猜想”、GPT-6.2 Astra 助攻 MIT 推进三体问题证明，Nature Computational Science 刊发无矩阵乘法（MatMul-free）2.7B 语言模型，性能比肩预训练 Transformer 且神经形态硬件能耗骤降 28 倍；三是智能体切入真金白银的交易、货运与沙箱实战——Robinhood 推出支持 ChatGPT/Muse/Grok Bot 的智能体交易，Kodiak 为宜家启动无安全员卡车货运，Grok Build 新增 macOS 与安卓模拟器，而 DeepMind 研究员辞职警示“AI 版切尔诺贝利”、微软 CEO 呼吁按成本价向网安防御方优先供给前沿模型，提醒失控风险正在逼近实战临界点。",
+      "selected_count": 38,
+      "raw_articles": 321,
+      "multi_source_clusters": 24,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-20",
       "weekday": "周日",
