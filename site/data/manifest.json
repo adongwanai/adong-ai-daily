@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-21 09:03:21",
-  "total_days": 24,
-  "total_items": 866,
-  "latest_date": "2026-12-21",
+  "generated_at": "2026-12-22 09:02:45",
+  "total_days": 25,
+  "total_items": 904,
+  "latest_date": "2026-12-22",
   "days": [
+    {
+      "date": "2026-12-22",
+      "weekday": "周二",
+      "update_time": "2026-12-22 09:00:20",
+      "daily_take": "今日 AI 产业迎来一波重量级硬核发布与商业分水岭：一是闭源双雄同步甩出垂直王牌并试水“顶级模型私有化售卖”——Anthropic 发布支持一句话生成可 3D 打印模型的 Claude Sonnet 5.6 与 Opus 5.6，OpenAI 推出面向少数企业的 Voyager 项目与首款专攻芯片设计和机器人的模型 GPT-Ada、同日发布网络安全专模 GPT-6.2 Cyber，两家均被曝拟以数亿美元级别出售未公开前沿模型访问权；二是算力账本与开源调用双双刷出震撼实测——SemiAnalysis 实测经 GPT-Ada 优化的推理栈令 AMD MI355X 每美元 Token 产出最高达最佳公开 GB300 NVL72 的 2.09 倍，DeepSeek 则包揽全球周调用榜前三、新版本上线首周消耗百万亿 Token，vLLM 星标破 9.6 万且昇腾成为核心共建方；三是 Agent 控制权与安全护栏同步升级——谷歌上线手机版 Antigravity、亚马逊首次向第三方个人 AI 助手开放购物、Pi 开源“Agent 小型操作系统”Pi Roam，而 Anthropic 修订《Claude 宪法》严禁未经人类确认执行破坏操作、英伟达开源 NOCA 框架从外部给 AI 操控电脑上锁，给狂飙的智能体加上硬刹车。",
+      "selected_count": 38,
+      "raw_articles": 317,
+      "multi_source_clusters": 15,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-21",
       "weekday": "周一",
