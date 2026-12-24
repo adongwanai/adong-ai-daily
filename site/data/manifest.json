@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-23 09:05:10",
-  "total_days": 26,
-  "total_items": 942,
-  "latest_date": "2026-12-23",
+  "generated_at": "2026-12-24 09:03:14",
+  "total_days": 27,
+  "total_items": 980,
+  "latest_date": "2026-12-24",
   "days": [
+    {
+      "date": "2026-12-24",
+      "weekday": "周四",
+      "update_time": "2026-12-24 09:00:25",
+      "daily_take": "今日 AI 产业呈现“国产开源与算力基建全面提速、AI4Science 步入临床与硬科学深水区、智能体安全与个人助手双双进入祛魅期”三条主线：一是开源与算力栈同日重拳出击，智谱开源 754B 参数 GLM-5.4，商汤发布 4B 开源全模态决策模型 SenseNova Decision，面壁推出后续开源的 MiniCPM-o 5.5，智子芯元开源 DeepSeek × 昇腾 950DT 方案实测吞吐超 DeepInfer 26.2%，八部门亦发文支持民企牵头人工智能与具身智能重大项目；二是生命科学与医疗 AI 迎来硬核验收，西湖大学借阿里 AI 与虚拟细胞研发的帕金森新药获 FDA 人体试验许可，国产 125B 生命科学模型多项评测超越 GPT-6.2 Astra，Nature Biomedical Engineering 301 人临床试验显示机器人超声图像优于低年资医师，谷歌同步开源 MedGemma 2；三是智能体风险与产品形态同步纠偏，Anthropic 被曝内部运行 5 万支智能体小队且被 Replit CEO 痛批开放虚拟机 root 权限可修改监控软件，Cloudflare 披露 12 月以来 AI 驱动网络攻击求助量暴涨 3,000%，个人助手侧腾讯 QClaw 今日停运、谷歌 AI Studio 负责人吐槽个人 Agent 通知轰炸“像上班”，Physical Intelligence 联创亦对纯仿真和看视频训机器人泼下冷水。",
+      "selected_count": 38,
+      "raw_articles": 318,
+      "multi_source_clusters": 16,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-23",
       "weekday": "周三",
