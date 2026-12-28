@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-24 09:03:14",
-  "total_days": 27,
-  "total_items": 980,
-  "latest_date": "2026-12-24",
+  "generated_at": "2026-12-28 13:17:41",
+  "total_days": 28,
+  "total_items": 1018,
+  "latest_date": "2026-12-28",
   "days": [
+    {
+      "date": "2026-12-28",
+      "weekday": "周一",
+      "update_time": "2026-12-28 13:13:00",
+      "daily_take": "今日 AI 行业聚焦“Agent Harness 极简化与自进化分叉、具身模型由 VLA 向世界动作模型集体换挡、安全攻防与可靠性警报集中拉响”三条主线：一是围绕 Agent 外围框架出现正面碰撞，Claude Code 之父双源发声称多 Agent 没涌现、RAG 不如纯文本、好框架都在狂删 Harness，另一侧 HF 189 赞高热论文 RSIBench 与 RSI-Galaxy 押注让智能体递归自改进自身 Harness，开源侧 Agent-Reach（+1,913 Star）与 MinerU（+963 Star）持续补齐工具管道；二是具身智能加速摆脱单一 VLA 路径，arXiv 受控评测显示世界动作模型（WAM）在多数任务击败 VLA，上交大 M-WAM 实现单张 4090 上 81 毫秒预演三维轨迹，RoLT、Rehearsal、字节 Seed 20 小时数据泛化方案 VTA 与直接产出 3DGS 的开源 ArgsWorld 密集亮相；三是安全与可靠性红灯全面亮起，Mistral AI 遭网络攻击致 Vibe 沙盒疑现泄露风险，超 50 家支付机构遭 AI 辅助黑客攻击，《科学》测出 GPT-5.5 等模型六轮医疗对话安全失守率达 82.6%，开源侧则由蚂蚁百灵 Ling-3.3-flash 登顶开源 Flash 榜与免训练合并 10 个 Qwen4 专家模型的 Uni-Merge 稳住效率基本盘。",
+      "selected_count": 38,
+      "raw_articles": 320,
+      "multi_source_clusters": 21,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-24",
       "weekday": "周四",
