@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-28 13:17:41",
-  "total_days": 28,
-  "total_items": 1018,
-  "latest_date": "2026-12-28",
+  "generated_at": "2026-12-29 17:15:58",
+  "total_days": 29,
+  "total_items": 1056,
+  "latest_date": "2026-12-29",
   "days": [
+    {
+      "date": "2026-12-29",
+      "weekday": "周二",
+      "update_time": "2026-12-29 17:11:26",
+      "daily_take": "今日 AI 行业聚焦“Agent 架构收敛到长周期编排与成本算账、具身智能加速量产并获 60 亿大额融资、全双工实时交互与国产异构算力齐头突围”三条主线：一是 Agent 工程全面进入降本提效与架构定型期，腾讯混元开源 Hypa 并发布 Hy4-Hypa 以五接口复用 Coding Agent Harness 将平均成功率从 34.0% 拉升至 64.7%，MiniMax 三源共振公开 AI 管家 Bunny 底层架构以单条长周期主对话统筹 20 项并行任务，openJiuwen JiuwenRouter 拿下路由双榜第一且最高省本 66.5%，而量子位“20% 任务吃掉 80% Token 预算”与极客公园“企业级 Agent 批量死亡”观察则敲响商业算账警钟；二是具身智能真机落地与资本同步提速，蚂蚁灵波完成 60 亿元 A 轮融资，优必选工业人形机器人累计下线突破 5,000 台，Dexmal 开源约 5B 参数 DM1-Flash 在 Thinking 模式真机零样本成功率达 62.92%，KIWI 将世界模型额外延迟减半，宇树开源 Dex5-S 灵巧手技能，18 家高校联合发布 RoboQuiz1.0；三是实时交互与底座安全双线推进，HF 33 赞热文 LLaDA3.0-Live 开源 7.9B MoE（激活 1.3B）全双工语音模型，OpenAI 推出用 iPhone 直接开发 App 新功能，安全侧 360 起底“打金”攻击并发布金融专项防护方案，算力侧则有高盛 1.4 万亿美元投资预期、openPangu 开源“国芯训国模”方案与摩尔线程 MTT S6000 新品同日亮相。",
+      "selected_count": 38,
+      "raw_articles": 321,
+      "multi_source_clusters": 16,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-28",
       "weekday": "周一",
