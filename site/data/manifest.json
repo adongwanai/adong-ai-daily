@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-29 17:15:58",
-  "total_days": 29,
-  "total_items": 1056,
-  "latest_date": "2026-12-29",
+  "generated_at": "2026-12-30 09:04:03",
+  "total_days": 30,
+  "total_items": 1094,
+  "latest_date": "2026-12-30",
   "days": [
+    {
+      "date": "2026-12-30",
+      "weekday": "周三",
+      "update_time": "2026-12-30 09:01:18",
+      "daily_take": "今天最集中的信号是“代码重写一切”与“算账划边界”并行：视频与具身圈子正从端到端黑盒转向可编辑代码（Opus 5.6 11 小时写代码做出雨夜赛车片、英伟达开源 515 个 AI 协同复刻方案、翁家翌用 365 字节代码实现转笔）；产业侧一边是谷歌承认两款 Gemini 最强模型代码被盗叠加欧洲企业忧虑断供转投开源模型，一边是消费级人形机器人迈入 5,000 台级交付与国产算力持续放量。",
+      "selected_count": 38,
+      "raw_articles": 321,
+      "multi_source_clusters": 16,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-29",
       "weekday": "周二",
