@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-30 09:04:03",
-  "total_days": 30,
-  "total_items": 1094,
-  "latest_date": "2026-12-30",
+  "generated_at": "2026-12-31 09:04:36",
+  "total_days": 31,
+  "total_items": 1132,
+  "latest_date": "2026-12-31",
   "days": [
+    {
+      "date": "2026-12-31",
+      "weekday": "周四",
+      "update_time": "2026-12-31 09:01:17",
+      "daily_take": "今天一手信号集中在两条主线：一是 Agent 从“调工具写业务代码”进一步下沉到改权重、写像素渲染物理世界和管自身内存与调度（When Agents Can Rewrite Model Weights、PixelWorld、Cast、MemGist）；二是具身与全双工多模态进入真机交付与开源竞速（小米 Xiaomi-Robotics-2、LLaDA3.0-Live、MiniCPM-o 5.5、MAGI-2）。与此同时，多租户记忆跨边界拼装、SVG 隐写通信、开源协议反制 Claude 等安全与信任裂痕也在同步放大。",
+      "selected_count": 38,
+      "raw_articles": 324,
+      "multi_source_clusters": 17,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-30",
       "weekday": "周三",
