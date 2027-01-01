@@ -1,9 +1,19 @@
 {
-  "generated_at": "2026-12-31 09:04:36",
-  "total_days": 31,
-  "total_items": 1132,
-  "latest_date": "2026-12-31",
+  "generated_at": "2027-01-01 09:03:17",
+  "total_days": 32,
+  "total_items": 1170,
+  "latest_date": "2027-01-01",
   "days": [
+    {
+      "date": "2027-01-01",
+      "weekday": "周五",
+      "update_time": "2027-01-01 09:01:15",
+      "daily_take": "开年第一天的信号非常集中：具身智能与 Agent 评测都在从“刷离线分”转向“真机效率与线上可验证环境”，国产算力（昇腾 8,192 卡训出 285B Xing4.1-Flash、PyPTO 整网优化）继续在开源权重与 Infra 层面推进，而 Anthropic 数据边界争议与美议员提案把“数据归属与开源监管”摆到了台面。",
+      "selected_count": 38,
+      "raw_articles": 313,
+      "multi_source_clusters": 29,
+      "insight_count": 5
+    },
     {
       "date": "2026-12-31",
       "weekday": "周四",
