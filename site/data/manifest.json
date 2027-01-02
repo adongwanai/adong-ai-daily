@@ -1,9 +1,19 @@
 {
-  "generated_at": "2027-01-01 09:03:17",
-  "total_days": 32,
-  "total_items": 1170,
-  "latest_date": "2027-01-01",
+  "generated_at": "2027-01-02 09:03:34",
+  "total_days": 33,
+  "total_items": 1208,
+  "latest_date": "2027-01-02",
   "days": [
+    {
+      "date": "2027-01-02",
+      "weekday": "周六",
+      "update_time": "2027-01-02 09:01:24",
+      "daily_take": "开年第二天，AI 圈的注意力同时收束到三件更硬的事：具身智能与世界动作模型加速走向纯强化学习和真机闭环，资本持续押注通用机器人基座；Agent 工程侧从堆砌 Prompt 转向技能评测、上下文裁剪与持久化协作；安全与合规不再停留在口头倡议，纽约州 72 小时事故上报新法正式生效，叠加攻防演练失控和服务端数据隔离承诺，治理压力直接落到工程链路里。",
+      "selected_count": 38,
+      "raw_articles": 322,
+      "multi_source_clusters": 31,
+      "insight_count": 5
+    },
     {
       "date": "2027-01-01",
       "weekday": "周五",
